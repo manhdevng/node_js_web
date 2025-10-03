@@ -1,0 +1,35 @@
+{
+  "name": "webnodejs",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "nodejs",
+    "js"
+  ],
+  "homepage": "https://github.com/manhdevng/node_js_web#readme",
+  "bugs": {
+    "url": "https://github.com/manhdevng/node_js_web/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manhdevng/node_js_web.git"
+  },
+  "license": "ISC",
+  "author": "manhnguyen",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "nodemon --inspect src/index.js",
+    "watch": "sass --watch src/resources/scss --output :src/public/css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+},
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.3"
+  },
+  "devDependencies": {
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.10",
+    "sass": "^1.93.2"
+  }
+}
